@@ -97,11 +97,3 @@ src/
   hooks/            useBreakpoint
   lib/              the Supabase client, secure storage, notifications
 ```
-
-## For teachers
-
-- To change lesson text or quizzes, edit the files in `src/content`. To add a step, add an object to `steps`.
-- `npm run check:solutions` runs the checks against the sample solutions. All of them should pass.
-- To hide the answers, delete `src/exercises/solutions`, then remove `Target` and the solution imports from `src/exercises/index.ts`, `src/exercises/previews.tsx` and `src/app/preview/[id].tsx`.
-- The practice server is `src/lib/practice-server.ts`. It copies only the parts of Supabase that the lessons use.
-- The lessons work without internet once the app is loaded. Only a student's own Supabase project needs it.
